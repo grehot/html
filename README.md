@@ -1,3 +1,3 @@
 # Dépôt de test
 
-Test de source HTML et de déploiement de ces sources sous forme de site.
+Test d'un dépôt Git contenant des sources HTML et de déploiement de ces sources sur Render.com.
